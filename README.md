@@ -9,6 +9,7 @@ Pick a pony to download her signed APK. Each pony has a separate app, conversati
 | Rarity | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Rarity.apk) | Carousel Boutique |
 | Pinkie Pie | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Pinkie.apk) | Sugarcube Corner |
 | Applejack | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Applejack.apk) | Sweet Apple Acres |
+| Rainbow Dash | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Rainbow.apk) | Cloudominium |
 
 ## Install or update
 
