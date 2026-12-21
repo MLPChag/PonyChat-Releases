@@ -10,6 +10,7 @@ Pick a pony to download her signed APK. Each pony has a separate app, conversati
 | Pinkie Pie | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Pinkie.apk) | Sugarcube Corner |
 | Applejack | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Applejack.apk) | Sweet Apple Acres |
 | Rainbow Dash | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Rainbow.apk) | Cloudominium |
+| Trixie | [2D](https://github.com/MLPChag/PonyChat-Releases/releases/latest/download/Trixie.apk) | Trixie’s wagon |
 
 ## Install or update
 
